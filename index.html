@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinPulse — Gestão Financeira</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css" />
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body class="bg-[#0f172a] font-[Poppins] text-slate-100 min-h-screen antialiased">
+
+  <div class="mx-auto max-w-2xl px-4 pb-10 sm:max-w-3xl lg:max-w-5xl">
+
+    <!-- ===================== CABEÇALHO ===================== -->
+    <header class="flex items-center justify-between py-6">
+      <div class="flex items-center gap-2">
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 to-indigo-600 shadow-lg shadow-indigo-900/40">
+          <svg class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 13h2l2-5 3 10 3-14 3 9h5" />
+          </svg>
+        </div>
+        <span class="text-lg font-semibold tracking-tight">Fin<span class="text-violet-400">Pulse</span></span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button type="button" aria-label="Notificações" class="relative flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 transition hover:bg-white/10 hover:text-white">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+          </svg>
+          <span class="absolute right-2.5 top-2.5 h-2 w-2 rounded-full bg-rose-500 ring-2 ring-[#0f172a]"></span>
+        </button>
+
+        <img
+          src="https://images.pexels.com/photos/5308640/pexels-photo-5308640.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+          alt="Avatar de Alex"
+          class="h-10 w-10 rounded-full border-2 border-violet-400/60 object-cover shadow-lg"
+        />
+      </div>
+    </header>
+
+    <!-- Mensagem de boas-vindas -->
+    <p class="mb-6 text-sm text-slate-400">
+      Olá, <span class="font-semibold text-white">Alex</span>. Bem-vindo de volta!
+    </p>
+
+    <!-- ===================== CARD PRINCIPAL DE SALDO ===================== -->
+    <section class="rounded-2xl border border-white/10 bg-white/5 p-6 shadow-lg backdrop-blur-sm sm:p-8">
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="text-sm text-slate-400">Saldo total</p>
+          <p class="mt-1 text-4xl font-bold tracking-tight sm:text-5xl">R$ 8.450,20</p>
+          <div class="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400">
+            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+            </svg>
+            Rendimento de +2,4% este mês
+          </div>
+        </div>
+      </div>
+
+      <!-- Atalhos rápidos -->
+      <div class="mt-8 grid grid-cols-4 gap-3">
+        <button type="button" class="group flex flex-col items-center gap-2 rounded-2xl border border-white/10 bg-white/5 py-4 shadow-lg transition hover:-translate-y-0.5 hover:border-violet-400/40 hover:bg-violet-500/10">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-500/20 text-violet-300 transition group-hover:bg-violet-500 group-hover:text-white">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </span>
+          <span class="text-xs font-medium text-slate-300">Pix</span>
+        </button>
+
+        <button type="button" class="group flex flex-col items-center gap-2 rounded-2xl border border-white/10 bg-white/5 py-4 shadow-lg transition hover:-translate-y-0.5 hover:border-indigo-400/40 hover:bg-indigo-500/10">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-300 transition group-hover:bg-indigo-500 group-hover:text-white">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h2m4 0h2M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </span>
+          <span class="text-xs font-medium text-slate-300">Pagar</span>
+        </button>
+
+        <button type="button" class="group flex flex-col items-center gap-2 rounded-2xl border border-white/10 bg-white/5 py-4 shadow-lg transition hover:-translate-y-0.5 hover:border-sky-400/40 hover:bg-sky-500/10">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/20 text-sky-300 transition group-hover:bg-sky-500 group-hover:text-white">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m-8 6H4m0 0l4 4m-4-4l4-4" />
+            </svg>
+          </span>
+          <span class="text-xs font-medium text-slate-300">Transferir</span>
+        </button>
+
+        <button type="button" class="group flex flex-col items-center gap-2 rounded-2xl border border-white/10 bg-white/5 py-4 shadow-lg transition hover:-translate-y-0.5 hover:border-emerald-400/40 hover:bg-emerald-500/10">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/20 text-emerald-300 transition group-hover:bg-emerald-500 group-hover:text-white">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+            </svg>
+          </span>
+          <span class="text-xs font-medium text-slate-300">Guardar</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================== RESUMO FINANCEIRO ===================== -->
+    <section class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg">
+        <div class="flex items-center gap-3">
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0l-6 6m6-6l6 6" />
+            </svg>
+          </span>
+          <p class="text-sm text-slate-400">Entradas</p>
+        </div>
+        <p class="mt-4 text-2xl font-bold text-emerald-400">R$ 5.200,00</p>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg">
+        <div class="flex items-center gap-3">
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-rose-500/15 text-rose-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l6-6m-6 6l-6-6" />
+            </svg>
+          </span>
+          <p class="text-sm text-slate-400">Saídas</p>
+        </div>
+        <p class="mt-4 text-2xl font-bold text-rose-400">R$ 1.849,80</p>
+      </div>
+
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg">
+        <div class="flex items-center gap-3">
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-500/15 text-violet-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 8h14M5 8a2 2 0 110-4h1a2 2 0 012 2v2m-3 0v10a2 2 0 002 2h8a2 2 0 002-2V8m-9 4h4" />
+            </svg>
+          </span>
+          <p class="text-sm text-slate-400">Guardado</p>
+        </div>
+        <p class="mt-4 text-2xl font-bold text-violet-400">R$ 1.400,00</p>
+      </div>
+    </section>
+
+    <!-- ===================== TRANSAÇÕES RECENTES ===================== -->
+    <section class="mt-6 rounded-2xl border border-white/10 bg-white/5 shadow-lg">
+      <div class="flex items-center justify-between px-5 pt-5 sm:px-6">
+        <h2 class="text-base font-semibold">Transações recentes</h2>
+        <a href="#" class="text-sm font-medium text-violet-400 transition hover:text-violet-300">Ver todas</a>
+      </div>
+
+      <ul class="divide-y divide-white/5 p-3 sm:p-4">
+        <!-- Salário -->
+        <li class="flex items-center gap-4 rounded-xl px-2 py-3 transition hover:bg-white/5 sm:px-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.3A7.7 7.7 0 0016 6.6V5a2 2 0 10-4 0v1h-.5V5a2 2 0 10-4 0v1.6A2 2 0 006 9v6a2 2 0 001.5 1.9V18a2 2 0 104 0v-1h1v1a2 2 0 104 0v-1.1c1.9-.6 3.4-2 3.5-3.6z" />
+            </svg>
+          </span>
+          <div class="min-w-0 flex-1">
+            <p class="truncate text-sm font-medium">Salário</p>
+            <p class="text-xs text-slate-400">05 dez · Empresa LTDA</p>
+          </div>
+          <span class="text-sm font-semibold text-emerald-400">+ R$ 5.200,00</span>
+        </li>
+
+        <!-- Mercado -->
+        <li class="flex items-center gap-4 rounded-xl px-2 py-3 transition hover:bg-white/5 sm:px-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-rose-500/15 text-rose-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.3 2.3A1 1 0 005.4 17H17m-8 4a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z" />
+            </svg>
+          </span>
+          <div class="min-w-0 flex-1">
+            <p class="truncate text-sm font-medium">Mercado</p>
+            <p class="text-xs text-slate-400">04 dez · Supermercado Central</p>
+          </div>
+          <span class="text-sm font-semibold text-rose-400">− R$ 312,45</span>
+        </li>
+
+        <!-- Netflix -->
+        <li class="flex items-center gap-4 rounded-xl px-2 py-3 transition hover:bg-white/5 sm:px-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-rose-500/15 text-rose-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </span>
+          <div class="min-w-0 flex-1">
+            <p class="truncate text-sm font-medium">Netflix</p>
+            <p class="text-xs text-slate-400">03 dez · Assinatura mensal</p>
+          </div>
+          <span class="text-sm font-semibold text-rose-400">− R$ 55,90</span>
+        </li>
+
+        <!-- Transferência Pix -->
+        <li class="flex items-center gap-4 rounded-xl px-2 py-3 transition hover:bg-white/5 sm:px-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-violet-500/15 text-violet-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </span>
+          <div class="min-w-0 flex-1">
+            <p class="truncate text-sm font-medium">Transferência Pix</p>
+            <p class="text-xs text-slate-400">02 dez · Enviada para Marina S.</p>
+          </div>
+          <span class="text-sm font-semibold text-rose-400">− R$ 180,00</span>
+        </li>
+
+        <!-- Freelance -->
+        <li class="flex items-center gap-4 rounded-xl px-2 py-3 transition hover:bg-white/5 sm:px-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-sky-500/15 text-sky-400">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.3A7.7 7.7 0 0016 6.6V5a2 2 0 10-4 0v1h-.5V5a2 2 0 10-4 0v1.6A2 2 0 006 9v6a2 2 0 001.5 1.9V18a2 2 0 104 0v-1h1v1a2 2 0 104 0v-1.1c1.9-.6 3.4-2 3.5-3.6z" />
+            </svg>
+          </span>
+          <div class="min-w-0 flex-1">
+            <p class="truncate text-sm font-medium">Projeto Freelance</p>
+            <p class="text-xs text-slate-400">01 dez · Cliente Studio X</p>
+          </div>
+          <span class="text-sm font-semibold text-emerald-400">+ R$ 1.250,00</span>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+</body>
+</html>

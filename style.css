@@ -1,0 +1,40 @@
+/* ===== FinPulse — estilos personalizados ===== */
+
+/* Fonte Poppins (com fallback Inter) via Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', 'Inter', sans-serif;
+}
+
+/* Barra de rolagem personalizada (WebKit: Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8b5cf6, #6366f1);
+  border-radius: 999px;
+  border: 2px solid #0f172a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #a78bfa, #818cf8);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #8b5cf6 #0f172a;
+}
+
+/* Seleção de texto combinando com o tema */
+::selection {
+  background: rgba(139, 92, 246, 0.4);
+  color: #ffffff;
+}
